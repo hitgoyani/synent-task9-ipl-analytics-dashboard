@@ -25,9 +25,15 @@ data/*.parquet
 # Re-run the notebook to regenerate model.pkl
 model/*.pkl
 model/*.pkl.gz
+data/baselines/
+data/raw/
+data/processed/
+model/generations/
+model/current.json
 
-# ── OS / Editor ───────────────────────────────────────────────────────────────
+# ── OS / Editor / Tools ───────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
 .env
 *.log
+.ruff_cache/

@@ -1,12 +1,13 @@
 @echo off
-title IPL Live Win Probability Predictor
+setlocal
 cd /d "%~dp0"
-echo =======================================================
-echo    Starting IPL Live Win Probability Predictor...
-echo =======================================================
-..\.venv\Scripts\python.exe -m streamlit run app.py
-if %errorlevel% neq 0 (
-    echo.
-    echo [ERROR] Failed to start Streamlit app. Please ensure the virtual environment is present.
-    pause
+set "PY_EXE="
+if exist ".venv\Scripts\python.exe" set "PY_EXE=.venv\Scripts\python.exe"
+if not defined PY_EXE if defined VIRTUAL_ENV if exist "%VIRTUAL_ENV%\Scripts\python.exe" set "PY_EXE=%VIRTUAL_ENV%\Scripts\python.exe"
+if not defined PY_EXE if exist "..\.venv\Scripts\python.exe" set "PY_EXE=..\.venv\Scripts\python.exe"
+if defined PY_EXE (
+    "%PY_EXE%" -m streamlit run app.py %*
+) else (
+    python -m streamlit run app.py %*
 )
+exit /b %errorlevel%

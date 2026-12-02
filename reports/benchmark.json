@@ -1,0 +1,1439 @@
+{
+  "artifact_sha256": "6f704871e035392e75cd1c39307a6f695e9a22326ff72532a355cebf4f46882a",
+  "baseline_match_balanced": {
+    "accuracy": 0.5777777777777777,
+    "brier": 0.2458581122096714,
+    "confusion": [
+      [
+        0.0,
+        57.000000000000206
+      ],
+      [
+        0.0,
+        78.0000000000047
+      ]
+    ],
+    "f1": 0.7323943661971696,
+    "log_loss": 0.6848523337308281,
+    "precision": 0.577777777777761,
+    "recall": 1.0,
+    "roc_auc": 0.5
+  },
+  "bytes": 1973,
+  "dataset": "a111ec5190fd85844337d8bcc7a42b94e44cf84f362356e181329f555816b13e",
+  "diagnostics": {
+    "bootstrap_95": {
+      "brier": [
+        0.10787864746747829,
+        0.1571193428524257
+      ],
+      "brier_gain": [
+        0.08572892796933494,
+        0.14054936407571866
+      ],
+      "log_loss": [
+        0.3404800585974461,
+        0.4706289111118852
+      ]
+    },
+    "groups": {
+      "balls_remaining": {
+        "(0, 12]": {
+          "brier": 0.044594776428121055,
+          "log_loss": 0.14307024032781632,
+          "matches": 95,
+          "rows": 867
+        },
+        "(12, 30]": {
+          "brier": 0.07002132316836593,
+          "log_loss": 0.22466705949722612,
+          "matches": 127,
+          "rows": 2157
+        },
+        "(30, 60]": {
+          "brier": 0.10170966084462073,
+          "log_loss": 0.31979638832436946,
+          "matches": 133,
+          "rows": 4114
+        },
+        "(60, 90]": {
+          "brier": 0.13774669995948524,
+          "log_loss": 0.42695617554036686,
+          "matches": 135,
+          "rows": 4163
+        },
+        "(90, 120]": {
+          "brier": 0.2139388248337782,
+          "log_loss": 0.6237388291495765,
+          "matches": 135,
+          "rows": 4242
+        }
+      },
+      "batting_team": {
+        "Chennai Super Kings": {
+          "brier": 0.097447910367863,
+          "log_loss": 0.3168293141601629,
+          "matches": 14,
+          "rows": 1676
+        },
+        "Delhi Capitals": {
+          "brier": 0.22264991704359371,
+          "log_loss": 0.65826199196015,
+          "matches": 16,
+          "rows": 1896
+        },
+        "Gujarat Titans": {
+          "brier": 0.08933501571756516,
+          "log_loss": 0.2912359355402192,
+          "matches": 18,
+          "rows": 2101
+        },
+        "Kolkata Knight Riders": {
+          "brier": 0.12799099469547578,
+          "log_loss": 0.41338799186369113,
+          "matches": 13,
+          "rows": 1434
+        },
+        "Mumbai Indians": {
+          "brier": 0.11279660624991848,
+          "log_loss": 0.3506591106188686,
+          "matches": 12,
+          "rows": 1368
+        },
+        "Punjab Kings": {
+          "brier": 0.15299608903594614,
+          "log_loss": 0.45263487479091374,
+          "matches": 14,
+          "rows": 1669
+        },
+        "Rajasthan Royals": {
+          "brier": 0.14767319878854124,
+          "log_loss": 0.4196542634351001,
+          "matches": 15,
+          "rows": 1702
+        },
+        "Royal Challengers Bengaluru": {
+          "brier": 0.12741845099408525,
+          "log_loss": 0.37518021997969375,
+          "matches": 15,
+          "rows": 1577
+        }
+      },
+      "phase": {
+        "death": {
+          "brier": 0.05848002225444192,
+          "log_loss": 0.1890085968209548,
+          "matches": 127,
+          "rows": 3024
+        },
+        "middle": {
+          "brier": 0.11480359842815255,
+          "log_loss": 0.35966185153260805,
+          "matches": 135,
+          "rows": 7437
+        },
+        "powerplay": {
+          "brier": 0.20435305625842254,
+          "log_loss": 0.598750253629473,
+          "matches": 135,
+          "rows": 5082
+        }
+      },
+      "required_rate": {
+        "(0.0, 6.0]": {
+          "brier": 0.022315899623217707,
+          "log_loss": 0.0905070101278413,
+          "matches": 78,
+          "rows": 1425
+        },
+        "(12.0, inf]": {
+          "brier": 0.1498687645489733,
+          "log_loss": 0.461523152405722,
+          "matches": 70,
+          "rows": 3951
+        },
+        "(6.0, 9.0]": {
+          "brier": 0.09886571626453076,
+          "log_loss": 0.3228669939190108,
+          "matches": 82,
+          "rows": 4283
+        },
+        "(9.0, 12.0]": {
+          "brier": 0.21956803180296688,
+          "log_loss": 0.6257828166957378,
+          "matches": 97,
+          "rows": 5884
+        }
+      },
+      "season": {
+        "2025": {
+          "brier": 0.1405931117904186,
+          "log_loss": 0.4255486395604117,
+          "matches": 67,
+          "rows": 7714
+        },
+        "2026": {
+          "brier": 0.1260638173936335,
+          "log_loss": 0.38784755566805246,
+          "matches": 68,
+          "rows": 7829
+        }
+      },
+      "venue": {
+        "Arun Jaitley Stadium": {
+          "brier": 0.1436476274551304,
+          "log_loss": 0.4355440676438178,
+          "matches": 13,
+          "rows": 1422
+        },
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow": {
+          "brier": 0.14356362610198525,
+          "log_loss": 0.43291566269180154,
+          "matches": 12,
+          "rows": 1379
+        },
+        "Eden Gardens, Kolkata": {
+          "brier": 0.13121575854146292,
+          "log_loss": 0.4027220632089068,
+          "matches": 12,
+          "rows": 1428
+        },
+        "MA Chidambaram Stadium": {
+          "brier": 0.09118026255523978,
+          "log_loss": 0.2969737153364672,
+          "matches": 13,
+          "rows": 1508
+        },
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh": {
+          "brier": 0.14008061218677378,
+          "log_loss": 0.44030195056646054,
+          "matches": 12,
+          "rows": 1379
+        },
+        "Narendra Modi Stadium, Ahmedabad": {
+          "brier": 0.08591616876202066,
+          "log_loss": 0.28578946068304323,
+          "matches": 17,
+          "rows": 1967
+        },
+        "Rajiv Gandhi International Stadium, Uppal": {
+          "brier": 0.07416293222323429,
+          "log_loss": 0.24480162772809985,
+          "matches": 12,
+          "rows": 1426
+        },
+        "Sawai Mansingh Stadium, Jaipur": {
+          "brier": 0.21306974270874182,
+          "log_loss": 0.5968752848177084,
+          "matches": 11,
+          "rows": 1258
+        },
+        "Wankhede Stadium, Mumbai": {
+          "brier": 0.10312420210631089,
+          "log_loss": 0.33398426866116954,
+          "matches": 12,
+          "rows": 1366
+        }
+      },
+      "wickets_remaining": {
+        "(0, 3]": {
+          "brier": 0.06840519093039563,
+          "log_loss": 0.20561987019809141,
+          "matches": 49,
+          "rows": 919
+        },
+        "(3, 6]": {
+          "brier": 0.08856300221141362,
+          "log_loss": 0.28099865149854747,
+          "matches": 101,
+          "rows": 3486
+        },
+        "(6, 10]": {
+          "brier": 0.14727005710129426,
+          "log_loss": 0.4520739305870016,
+          "matches": 135,
+          "rows": 11138
+        }
+      },
+      "zero_balls": {
+        "False": {
+          "brier": 0.1321387658971346,
+          "log_loss": 0.40337050741917946,
+          "matches": 135,
+          "rows": 15400
+        },
+        "True": {
+          "brier": 0.24988817237971842,
+          "log_loss": 0.7380214629643925,
+          "matches": 135,
+          "rows": 143
+        }
+      }
+    },
+    "reliability": [
+      {
+        "bin": 0,
+        "forecast": 0.036501349446131155,
+        "matches": 68,
+        "observed": 0.06259546601803308,
+        "rows": 3466
+      },
+      {
+        "bin": 1,
+        "forecast": 0.14846379319437344,
+        "matches": 79,
+        "observed": 0.2028470373986823,
+        "rows": 1648
+      },
+      {
+        "bin": 2,
+        "forecast": 0.24765859587155492,
+        "matches": 85,
+        "observed": 0.4190933043393122,
+        "rows": 1219
+      },
+      {
+        "bin": 3,
+        "forecast": 0.35025011130952216,
+        "matches": 83,
+        "observed": 0.6237920212933493,
+        "rows": 1117
+      },
+      {
+        "bin": 4,
+        "forecast": 0.4483245738929294,
+        "matches": 86,
+        "observed": 0.6407163014085201,
+        "rows": 1040
+      },
+      {
+        "bin": 5,
+        "forecast": 0.5484742147681282,
+        "matches": 87,
+        "observed": 0.7604263961195228,
+        "rows": 1028
+      },
+      {
+        "bin": 6,
+        "forecast": 0.6543505879485646,
+        "matches": 91,
+        "observed": 0.7839514414211507,
+        "rows": 996
+      },
+      {
+        "bin": 7,
+        "forecast": 0.7528474474228416,
+        "matches": 86,
+        "observed": 0.8852591996044524,
+        "rows": 1136
+      },
+      {
+        "bin": 8,
+        "forecast": 0.8537735246343447,
+        "matches": 81,
+        "observed": 0.9134726836772351,
+        "rows": 1250
+      },
+      {
+        "bin": 9,
+        "forecast": 0.9592942837878624,
+        "matches": 77,
+        "observed": 0.9790644042884372,
+        "rows": 2643
+      }
+    ]
+  },
+  "feature_version": "event-window-1",
+  "future_reserved_rows": 0,
+  "inference_median_ms": 3.6741000001256907,
+  "partitions": {
+    "calibrate": {
+      "dates": [
+        "2022-03-26",
+        "2022-05-29"
+      ],
+      "matches": 73,
+      "positive_matches": 36,
+      "positive_states": 4056,
+      "rows": 8575
+    },
+    "select": {
+      "dates": [
+        "2023-03-31",
+        "2024-05-26"
+      ],
+      "matches": 139,
+      "positive_matches": 68,
+      "positive_states": 7582,
+      "rows": 16281
+    },
+    "test": {
+      "dates": [
+        "2025-03-22",
+        "2026-05-31"
+      ],
+      "matches": 135,
+      "positive_matches": 78,
+      "positive_states": 8662,
+      "rows": 15543
+    },
+    "train": {
+      "dates": [
+        "2008-04-18",
+        "2019-05-12"
+      ],
+      "matches": 692,
+      "positive_matches": 380,
+      "positive_states": 42743,
+      "rows": 80577
+    },
+    "tune": {
+      "dates": [
+        "2020-09-19",
+        "2021-10-15"
+      ],
+      "matches": 114,
+      "positive_matches": 66,
+      "positive_states": 7366,
+      "rows": 13242
+    }
+  },
+  "python": "3.14.2",
+  "seconds": 34.67335570000023,
+  "seed": 42,
+  "selected": {
+    "brier": 0.1419313763766276,
+    "bytes": 1973,
+    "estimator_parameters": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "family": "logistic",
+    "features": [
+      "target",
+      "runs_required",
+      "wickets_remaining",
+      "balls_remaining",
+      "required_run_rate",
+      "recent_runs",
+      "recent_wickets"
+    ],
+    "log_loss": 0.43395066655420816,
+    "method": "raw",
+    "options": {},
+    "raw_fit_scores": {
+      "brier": 0.14033578883493167,
+      "log_loss": 0.4234117654725348
+    },
+    "refit_seconds": 0.16505829999960042,
+    "validation_metrics": {
+      "accuracy": 0.796226848566203,
+      "brier": 0.1419313763766276,
+      "confusion": [
+        [
+          61.165147861787034,
+          9.834852138212636
+        ],
+        [
+          18.48961591108482,
+          49.51038408891696
+        ]
+      ],
+      "f1": 0.777577325320764,
+      "log_loss": 0.43395066655420816,
+      "precision": 0.834277310809382,
+      "recall": 0.7280938836605181,
+      "roc_auc": 0.884132800274022
+    }
+  },
+  "selection": [
+    {
+      "brier": 0.25189904162518995,
+      "bytes": 2802,
+      "estimator_parameters": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "prior"
+      },
+      "family": "constant",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.6969529800914334,
+      "method": "raw",
+      "options": {},
+      "raw_fit_scores": {
+        "brier": 0.24752423681045158,
+        "log_loss": 0.6881897646458383
+      },
+      "refit_seconds": 0.21112270000003264,
+      "validation_metrics": {
+        "accuracy": 0.4892086330935252,
+        "brier": 0.25189904162518995,
+        "confusion": [
+          [
+            0.0,
+            71.00000000000193
+          ],
+          [
+            0.0,
+            68.00000000000237
+          ]
+        ],
+        "f1": 0.6570048309178445,
+        "log_loss": 0.6969529800914334,
+        "precision": 0.48920863309349205,
+        "recall": 1.0,
+        "roc_auc": 0.5
+      }
+    },
+    {
+      "brier": 0.1419313763766276,
+      "bytes": 1973,
+      "estimator_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "logistic",
+      "features": [
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.43395066655420816,
+      "method": "raw",
+      "options": {},
+      "raw_fit_scores": {
+        "brier": 0.14033578883493167,
+        "log_loss": 0.4234117654725348
+      },
+      "refit_seconds": 0.16505829999960042,
+      "validation_metrics": {
+        "accuracy": 0.796226848566203,
+        "brier": 0.1419313763766276,
+        "confusion": [
+          [
+            61.165147861787034,
+            9.834852138212636
+          ],
+          [
+            18.48961591108482,
+            49.51038408891696
+          ]
+        ],
+        "f1": 0.777577325320764,
+        "log_loss": 0.43395066655420816,
+        "precision": 0.834277310809382,
+        "recall": 0.7280938836605181,
+        "roc_auc": 0.884132800274022
+      }
+    },
+    {
+      "brier": 0.14267245024591346,
+      "bytes": 2214,
+      "estimator_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "logistic",
+      "features": [
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.4412074219220072,
+      "method": "sigmoid",
+      "options": {},
+      "raw_fit_scores": {
+        "brier": 0.14033578883493167,
+        "log_loss": 0.4234117654725348
+      },
+      "refit_seconds": 0.16505829999960042,
+      "validation_metrics": {
+        "accuracy": 0.7978618791099147,
+        "brier": 0.14267245024591346,
+        "confusion": [
+          [
+            59.729548902475514,
+            11.270451097524155
+          ],
+          [
+            16.826747706197605,
+            51.17325229380439
+          ]
+        ],
+        "f1": 0.7846028740886751,
+        "log_loss": 0.4412074219220072,
+        "precision": 0.8195102070277092,
+        "recall": 0.7525478278500383,
+        "roc_auc": 0.884132800274022
+      }
+    },
+    {
+      "brier": 0.14347417153925304,
+      "bytes": 3188,
+      "estimator_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "logistic",
+      "features": [
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.6020189296130093,
+      "method": "isotonic",
+      "options": {},
+      "raw_fit_scores": {
+        "brier": 0.14033578883493167,
+        "log_loss": 0.4234117654725348
+      },
+      "refit_seconds": 0.16505829999960042,
+      "validation_metrics": {
+        "accuracy": 0.7950600181229822,
+        "brier": 0.14347417153925304,
+        "confusion": [
+          [
+            61.36292867164741,
+            9.637071328352263
+          ],
+          [
+            18.84958615255285,
+            49.150413847448796
+          ]
+        ],
+        "f1": 0.775319642617676,
+        "log_loss": 0.6020189296130093,
+        "precision": 0.8360693385755005,
+        "recall": 0.7228002036389276,
+        "roc_auc": 0.882569146601716
+      }
+    },
+    {
+      "brier": 0.1439795179399241,
+      "bytes": 2368846,
+      "estimator_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 13,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 16,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 80,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "forest",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.443810433876242,
+      "method": "raw",
+      "options": {
+        "max_depth": 13
+      },
+      "raw_fit_scores": {
+        "brier": 0.08782810200849085,
+        "log_loss": 0.3001035155595839
+      },
+      "refit_seconds": 4.321731399999862,
+      "validation_metrics": {
+        "accuracy": 0.7880868717326889,
+        "brier": 0.1439795179399241,
+        "confusion": [
+          [
+            61.20606442674884,
+            9.793935573250943
+          ],
+          [
+            19.66198925590495,
+            48.33801074409648
+          ]
+        ],
+        "f1": 0.7664673725477507,
+        "log_loss": 0.443810433876242,
+        "precision": 0.8315223178700245,
+        "recall": 0.7108530991778645,
+        "roc_auc": 0.8804221818545879
+      }
+    },
+    {
+      "brier": 0.14490766808658084,
+      "bytes": 2371190,
+      "estimator_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 13,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 16,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 80,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "forest",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.44792159468874776,
+      "method": "sigmoid",
+      "options": {
+        "max_depth": 13
+      },
+      "raw_fit_scores": {
+        "brier": 0.08782810200849085,
+        "log_loss": 0.3001035155595839
+      },
+      "refit_seconds": 4.321731399999862,
+      "validation_metrics": {
+        "accuracy": 0.7924796218042246,
+        "brier": 0.14490766808658084,
+        "confusion": [
+          [
+            60.13531032256675,
+            10.86468967743297
+          ],
+          [
+            17.980642891779755,
+            50.01935710822208
+          ]
+        ],
+        "f1": 0.7761915978849979,
+        "log_loss": 0.44792159468874776,
+        "precision": 0.8215511246208311,
+        "recall": 0.7355787810032403,
+        "roc_auc": 0.8804221818545879
+      }
+    },
+    {
+      "brier": 0.14395909827175338,
+      "bytes": 2372073,
+      "estimator_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 13,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 16,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 80,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "forest",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.7353208508191119,
+      "method": "isotonic",
+      "options": {
+        "max_depth": 13
+      },
+      "raw_fit_scores": {
+        "brier": 0.08782810200849085,
+        "log_loss": 0.3001035155595839
+      },
+      "refit_seconds": 4.321731399999862,
+      "validation_metrics": {
+        "accuracy": 0.7916349777234507,
+        "brier": 0.14395909827175338,
+        "confusion": [
+          [
+            60.37131854111687,
+            10.628681458882868
+          ],
+          [
+            18.334056637557367,
+            49.66594336244451
+          ]
+        ],
+        "f1": 0.7742482341970625,
+        "log_loss": 0.7353208508191119,
+        "precision": 0.8237209122640876,
+        "recall": 0.7303815200359232,
+        "roc_auc": 0.8789426969668567
+      }
+    },
+    {
+      "brier": 0.15665851104934073,
+      "bytes": 40412,
+      "estimator_parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.08,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "boost",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.48001115531841626,
+      "method": "raw",
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "raw_fit_scores": {
+        "brier": 0.1099715355602754,
+        "log_loss": 0.3473624095127855
+      },
+      "refit_seconds": 2.652439299999969,
+      "validation_metrics": {
+        "accuracy": 0.7722309936352129,
+        "brier": 0.15665851104934073,
+        "confusion": [
+          [
+            61.36596314853241,
+            9.634036851467403
+          ],
+          [
+            22.025855033237576,
+            45.97414496676303
+          ]
+        ],
+        "f1": 0.7438689622401952,
+        "log_loss": 0.48001115531841626,
+        "precision": 0.8267514502999116,
+        "recall": 0.6760903671582562,
+        "roc_auc": 0.8649647428472704
+      }
+    },
+    {
+      "brier": 0.15866891012694398,
+      "bytes": 40867,
+      "estimator_parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.08,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "boost",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.5020075645852098,
+      "method": "sigmoid",
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "raw_fit_scores": {
+        "brier": 0.1099715355602754,
+        "log_loss": 0.3473624095127855
+      },
+      "refit_seconds": 2.652439299999969,
+      "validation_metrics": {
+        "accuracy": 0.7769025464325259,
+        "brier": 0.15866891012694398,
+        "confusion": [
+          [
+            60.41865344551572,
+            10.581346554484002
+          ],
+          [
+            20.429199491394527,
+            47.57080050860663
+          ]
+        ],
+        "f1": 0.754181385193784,
+        "log_loss": 0.5020075645852098,
+        "precision": 0.8180403116843843,
+        "recall": 0.699570595714779,
+        "roc_auc": 0.8649647428472704
+      }
+    },
+    {
+      "brier": 0.16337797593742323,
+      "bytes": 41609,
+      "estimator_parameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.08,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "family": "boost",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.9131873227174819,
+      "method": "isotonic",
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "raw_fit_scores": {
+        "brier": 0.1099715355602754,
+        "log_loss": 0.3473624095127855
+      },
+      "refit_seconds": 2.652439299999969,
+      "validation_metrics": {
+        "accuracy": 0.7747008938713515,
+        "brier": 0.16337797593742323,
+        "confusion": [
+          [
+            60.580792226158636,
+            10.4192077738411
+          ],
+          [
+            20.897367978040663,
+            47.10263202196033
+          ]
+        ],
+        "f1": 0.7505089488583965,
+        "log_loss": 0.9131873227174819,
+        "precision": 0.8188651856263903,
+        "recall": 0.6926857650288042,
+        "roc_auc": 0.8606612068442065
+      }
+    }
+  ],
+  "test_match_balanced": {
+    "accuracy": 0.8016143273464106,
+    "brier": 0.13327465239055647,
+    "confusion": [
+      [
+        50.41564472640695,
+        6.584355273593574
+      ],
+      [
+        20.197710534640798,
+        57.80228946535973
+      ]
+    ],
+    "f1": 0.8119060544102289,
+    "log_loss": 0.4065584639701863,
+    "precision": 0.8977372512531111,
+    "recall": 0.7410549931455929,
+    "roc_auc": 0.9104849098321355
+  },
+  "test_state_weighted": {
+    "accuracy": 0.7955993051534452,
+    "brier": 0.13662249832819975,
+    "confusion": [
+      [
+        6097,
+        784
+      ],
+      [
+        2393,
+        6269
+      ]
+    ],
+    "f1": 0.7978364619790009,
+    "log_loss": 0.415521393427103,
+    "precision": 0.8888416276761661,
+    "recall": 0.7237358577695683,
+    "roc_auc": 0.9061544609115258
+  },
+  "test_unseen_context": {
+    "batting_team": {
+      "categories": [
+        "Gujarat Titans",
+        "Lucknow Super Giants"
+      ],
+      "matches": 27,
+      "rows": 3170,
+      "scores": {
+        "brier": 0.09239841751666339,
+        "log_loss": 0.29830408951759046
+      }
+    },
+    "bowling_team": {
+      "categories": [
+        "Gujarat Titans",
+        "Lucknow Super Giants"
+      ],
+      "matches": 29,
+      "rows": 3349,
+      "scores": {
+        "brier": 0.15314806184450824,
+        "log_loss": 0.4655498560240884
+      }
+    },
+    "venue": {
+      "categories": [
+        "Barsapara Cricket Stadium, Guwahati",
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh"
+      ],
+      "matches": 28,
+      "rows": 3175,
+      "scores": {
+        "brier": 0.13051918177242244,
+        "log_loss": 0.4070740844225266
+      }
+    }
+  },
+  "threshold": 0.5,
+  "tuning": [
+    {
+      "brier": 0.24611818798565924,
+      "family": "constant",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.6853750812994324,
+      "options": {},
+      "seconds": 0.2189237000002322
+    },
+    {
+      "brier": 0.13935071254639303,
+      "family": "logistic",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.42195063001316685,
+      "options": {
+        "class_weight": null
+      },
+      "seconds": 0.6984984999999142
+    },
+    {
+      "brier": 0.14196724531094704,
+      "family": "logistic",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.4287951692472726,
+      "options": {
+        "class_weight": "balanced"
+      },
+      "seconds": 1.1728610000000117
+    },
+    {
+      "brier": 0.12931266194087626,
+      "family": "logistic",
+      "features": [
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.4018760011750827,
+      "options": {},
+      "seconds": 0.12387820000003558
+    },
+    {
+      "brier": 0.1398343598480354,
+      "family": "forest",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.44015329273561293,
+      "options": {
+        "max_depth": 8
+      },
+      "seconds": 2.9884619999997994
+    },
+    {
+      "brier": 0.1352883751564324,
+      "family": "forest",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.41851734908345495,
+      "options": {
+        "max_depth": 13
+      },
+      "seconds": 3.5310309999999845
+    },
+    {
+      "brier": 0.13948362445753257,
+      "family": "boost",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.4398596536858863,
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "seconds": 3.1120200000000295
+    },
+    {
+      "brier": 0.1453188165158094,
+      "family": "boost",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "current_runs",
+        "current_wickets",
+        "wickets_remaining",
+        "balls_completed",
+        "balls_remaining",
+        "runs_required",
+        "current_run_rate",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.4695967612065931,
+      "options": {
+        "max_leaf_nodes": 15
+      },
+      "seconds": 2.5702612000000045
+    },
+    {
+      "brier": 0.14147335832339414,
+      "family": "boost",
+      "features": [
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.45163462350304195,
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "seconds": 0.5510678999999072
+    },
+    {
+      "brier": 0.14127928581743227,
+      "family": "boost",
+      "features": [
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate"
+      ],
+      "log_loss": 0.4504377475280003,
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "seconds": 0.5354403999999704
+    },
+    {
+      "brier": 0.13767104825048088,
+      "family": "boost",
+      "features": [
+        "batting_team",
+        "bowling_team",
+        "venue",
+        "target",
+        "runs_required",
+        "wickets_remaining",
+        "balls_remaining",
+        "required_run_rate",
+        "recent_runs",
+        "recent_wickets"
+      ],
+      "log_loss": 0.4333438233646198,
+      "options": {
+        "max_leaf_nodes": 7
+      },
+      "seconds": 2.2721074999999473
+    }
+  ],
+  "versions": {
+    "joblib": "1.5.3",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  }
+}

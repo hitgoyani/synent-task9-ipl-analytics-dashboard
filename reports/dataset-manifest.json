@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495",
+  "dataset_id": "a111ec5190fd85844337d8bcc7a42b94e44cf84f362356e181329f555816b13e",
+  "feature_version": "event-window-1",
+  "outputs": {
+    "matches.csv": "83cdfc837ef0a965f33e7d449bf72609677539c44d2535c2eb9f69e10815bc09",
+    "quality.json": "7486fb015dc883bd81d2abc90831ca448d747e30a3cb70c58a3e2ef208e33593",
+    "states.csv": "74aa32f45ef96f3e3ccdb2e7aa2e8a8cb35c4fb6f66af14c342f17dc9b9afd23"
+  },
+  "processor_sha256": "ce8f82cfd2f3e7043e0d94ee8b8331e9227782094fa0e023479615e9b59bc4a0",
+  "provenance": {
+    "acquisition": "download",
+    "downloaded_utc": "2026-12-02T08:48:43.056356+00:00",
+    "sha256": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495",
+    "source_url": "https://cricsheet.org/downloads/ipl_json.zip"
+  },
+  "schema": "ipl-regulation-v1"
+}
